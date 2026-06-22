@@ -1,0 +1,19 @@
+Install Python (3.8+) if not already installed.
+pip install requests beautifulsoup4
+
+Run it:
+python job_tracker.py
+
+**NEED API KEY For Searching 
+
+Enter a job keyword when prompted (e.g., python, developer, data).
+GUI opens showing a table of jobs:
+
+Green rows = new/unvisited jobs
+Purple rows = visited jobs
+
+
+Double-click any job row → opens that job's link in your browser AND turns the row purple (marked visited) — state saved permanently in jobs.db.
+Click "Refresh Now" to manually check for new postings, or wait — it auto-refreshes every 5 minutes.
+Re-running later: visited status and job history persist via the jobs.db SQLite file in the same folder.
+To target a different job site (LinkedIn, Indeed, Naukri, etc.): replace the fetch_jobs() function — you'll need to check that site's API/ToS, since most major job boards block simple scraping and require official APIs or authenticated access.
