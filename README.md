@@ -1,4 +1,4 @@
-# jobseeker-ai-
+# jobseeker-Ai
 ( MINI PROJECT )
 
 Job Radar AI is a Python-based job monitoring platform that helps job seekers discover and track vacancies in real time.
